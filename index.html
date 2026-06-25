@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Where in the world?</title>
+    <link rel="stylesheet" href="./css.css" />
+  </head>
+  <body class="dark-mode">
+    <header class="header">
+      <h1 class="header__title">Where in the world?</h1>
+      <button class="dark-mode-btn">
+        <span class="dark-mode-btn__icon">🌙</span>
+        Dark Mode
+      </button>
+    </header>
+
+    <main class="main">
+      <div class="controls">
+        <div class="search-box">
+          <span class="search-box__icon">🔍</span>
+          <input
+            type="text"
+            class="search-box__input"
+            placeholder="Search for a country..."
+          />
+        </div>
+
+        <!-- <div class="filter">
+          <button class="filter__btn">
+            Filter by Region
+            <span class="filter__arrow">▾</span>
+          </button>
+          <ul class="filter__list">
+            <li class="filter__item">Africa</li>
+            <li class="filter__item">America</li>
+            <li class="filter__item">Asia</li>
+            <li class="filter__item">Europe</li>
+            <li class="filter__item">Oceania</li>
+          </ul>
+        </div> -->
+      </div>
+
+      <div class="cards"></div>
+    </main>
+    <script type="module" src="./javascript/script.js"></script>
+    <script type="module" src="./javascript/data.js"></script>
+    <script type="module" src="./javascript/mode.js"></script>
+  </body>
+</html>
