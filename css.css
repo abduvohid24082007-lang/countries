@@ -18,6 +18,23 @@ body {
   background-color: var(--primary-color);
   color: var(--text-color);
 }
+body.dark-mode .header,
+body.dark-mode .search-box__input,
+body.dark-mode .search-box,
+body.dark-mode .filter__btn,
+body.dark-mode .filter__list,
+body.dark-mode .card {
+  background-color: #2b3945;
+  color: var(--text-color);
+}
+
+body.dark-mode .card__info {
+  color: #d3d3d3;
+}
+
+body.dark-mode .filter__item:hover {
+  background-color: #3b4955;
+}
 /* Header */
 .header {
   background-color: #ffffff;
