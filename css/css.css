@@ -199,6 +199,83 @@ body.dark-mode .filter__item:hover {
 .card__info strong {
   font-weight: 600;
 }
+/* detail page */
+.container {
+  max-width: 1360px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.detail-section {
+  padding-top: 88px;
+  padding-bottom: 80px;
+}
+.detail-container {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  justify-content: space-between;
+}
+.detail-img {
+  width: 560px;
+  height: 401px;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.detail-intro {
+  width: 100%;
+
+  max-width: 598px;
+}
+.desc-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 68px;
+}
+.desc-r {
+  h1 {
+    margin-bottom: 20px;
+  }
+  p {
+    margin-bottom: 16px;
+    font-weight: bold;
+  }
+  span {
+    font-weight: normal;
+    display: inline-block;
+    padding-left: 20px;
+  }
+}
+.desc-l {
+  margin-top: 40px;
+  p {
+    margin-bottom: 16px;
+    font-weight: bold;
+  }
+  span {
+    font-weight: normal;
+    display: inline-block;
+    padding-left: 20px;
+  }
+}
+.desc-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  p {
+    font-weight: bold;
+  }
+  span {
+    font-weight: normal;
+    display: inline-block;
+    padding-left: 20px;
+    border: 1px solid gray;
+    padding: 5px 10px;
+  }
+}
 
 /* Responsive */
 /* @media (max-width: 1024px) {
